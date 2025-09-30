@@ -42,6 +42,18 @@ campo_senha.send_keys("Senai2023##")
 
 #FALTANDO CLICAR EM CONTINUAR NA SENHA PARA TERMINAR O LOGIN DO PIPEFY...
 
+#Pipefy
+#senaibarra.financeiro@sfiec.org.br
+#Senai2023##
+
+
+#BI
+#mmelima@sfiec.org.br
+#009865@A
+
+#Legacy
+#07353352302
+#v4F$h9B$b8
 
 
 
